@@ -1,2 +1,1 @@
-hola desde mi rama
-cambio a medias
+hola desde la rama conflicto
